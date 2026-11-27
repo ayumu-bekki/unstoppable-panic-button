@@ -1,0 +1,27 @@
+# --- OS / エディタ ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# --- ESP-IDF ビルド成果物 ---
+build/
+managed_components/
+firmware/sdkconfig
+firmware/sdkconfig.old
+# dependencies.lock は再現性のためコミットする
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- 秘密情報 ---
+.env
+*.pem
+*.key
+
+# --- 音声生成の中間ファイル ---
+tools/voice_wav/
